@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@lslvm/vitest':
-        specifier: github:i-doll/lslvm#main
-        version: lslvm@https://codeload.github.com/i-doll/lslvm/tar.gz/65a1298e7c7332f2bf5cc01054596973235a8704(vitest@4.1.5(vite@8.0.10))
+        specifier: github:i-doll/lslvm#release
+        version: lslvm@https://codeload.github.com/i-doll/lslvm/tar.gz/7ccf79b55b6e19e8d814eb91ab09f32401e111aa(vitest@4.1.5(vite@8.0.10))
       vitest:
         specifier: ^4.1.5
         version: 4.1.5(vite@8.0.10)
@@ -293,8 +293,8 @@ packages:
     resolution: {integrity: sha512-NXYBzinNrblfraPGyrbPoD19C1h9lfI/1mzgWYvXUTe414Gz/X1FD2XBZSZM7rRTrMA8JL3OtAaGifrIKhQ5yQ==}
     engines: {node: '>= 12.0.0'}
 
-  lslvm@https://codeload.github.com/i-doll/lslvm/tar.gz/65a1298e7c7332f2bf5cc01054596973235a8704:
-    resolution: {tarball: https://codeload.github.com/i-doll/lslvm/tar.gz/65a1298e7c7332f2bf5cc01054596973235a8704}
+  lslvm@https://codeload.github.com/i-doll/lslvm/tar.gz/7ccf79b55b6e19e8d814eb91ab09f32401e111aa:
+    resolution: {tarball: https://codeload.github.com/i-doll/lslvm/tar.gz/7ccf79b55b6e19e8d814eb91ab09f32401e111aa}
     version: 0.0.0
     engines: {node: '>=20'}
     peerDependencies:
@@ -659,7 +659,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.32.0
       lightningcss-win32-x64-msvc: 1.32.0
 
-  lslvm@https://codeload.github.com/i-doll/lslvm/tar.gz/65a1298e7c7332f2bf5cc01054596973235a8704(vitest@4.1.5(vite@8.0.10)):
+  lslvm@https://codeload.github.com/i-doll/lslvm/tar.gz/7ccf79b55b6e19e8d814eb91ab09f32401e111aa(vitest@4.1.5(vite@8.0.10)):
     dependencies:
       vitest: 4.1.5(vite@8.0.10)
 

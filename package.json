@@ -9,7 +9,7 @@
         "test:coverage": "vitest --coverage"
     },
     "devDependencies": {
-        "@lslvm/vitest": "github:i-doll/lslvm#main",
+        "@lslvm/vitest": "github:i-doll/lslvm#release",
         "vitest": "^4.1.5"
     }
 }
